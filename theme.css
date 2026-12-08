@@ -179,6 +179,23 @@ li{
   margin: 10px;
 }
 
+/* Free text after the last project panel */
+.bottom-note{
+  display: block;
+  break-inside: avoid;
+  margin: 0 0 15px;
+  padding: 0 10px;
+
+  text-align: right;
+  color: grey;
+  font-style: italic;
+  font-size: 0.85em;
+}
+
+.bottom-note p{
+  text-align: right;
+}
+
 .conference{
   margin-right: 20px; 
   text-align: justify;
